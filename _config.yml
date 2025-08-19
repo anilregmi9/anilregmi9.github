@@ -1,0 +1,12 @@
+title: "Anil Regmi"
+email: "your.email@example.com"
+description: "Geologist | Explorer | Researcher"
+baseurl: ""
+url: "https://anilregmi9.com.np"
+linkedin_username: "your-linkedin"
+github_username: "anilregmi9"
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+name: "Anil Regmi"
